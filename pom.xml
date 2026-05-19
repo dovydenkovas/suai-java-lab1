@@ -1,11 +1,11 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>info.stepanoff.trsis.lec2</groupId>
-  <artifactId>trsis.servlet.sample.form</artifactId>
+  <groupId>asd.library</groupId>
+  <artifactId>lab1</artifactId>
   <packaging>war</packaging>
   <version>1.0-SNAPSHOT</version>
-  <name>Lecture 2 Trsis Servlet Sample Maven Webapp with Form</name>
+  <name>lab1 - library site with to forms using servlet</name>
   <url>http://maven.apache.org</url>
   <dependencies>
         <dependency>
@@ -24,7 +24,7 @@
 
   </dependencies>
   <build>
-        <finalName>trsis-servlet-webapp-empty</finalName>
+        <finalName>library-lab1</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -50,7 +50,7 @@
                             <type>war</type>
                             <location>${project.build.directory}/${project.build.finalName}.war</location>
                             <properties>
-                                <context>/sample</context>
+                                <context>/lib</context>
                             </properties>
                         </deployable>
                     </deployables>

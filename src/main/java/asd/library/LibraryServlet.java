@@ -1,21 +1,21 @@
-package info.stepanoff.trsis.samples.jsp;
+package asd.library;
 
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 
-public class SampleServlet extends javax.servlet.http.HttpServlet {
+public class LibraryServlet extends javax.servlet.http.HttpServlet {
 
-    private String responseTemplate1
-            = "<html>\n"
-            + "<body>\n"
-            + "<h2>";
-
-    private String responseTemplate2
-            = "</h2>\n"
-            + "<form method='post' action='sample' target='_self'><input name='data'><input type='submit'></form></body>\n"
-            + "</html>";
-
+    private String page = """
+<html>
+<head>
+<title>Book {title}</title>
+<body>
+    
+</body>
+</html>
+"""
+    
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
         process(request, response, request.getParameter("data"));

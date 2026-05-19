@@ -3,15 +3,15 @@
  "http://java.sun.com/dtd/web-app_2_3.dtd" >
 
 <web-app>
-  <display-name>Archetype Created Web Application</display-name>
+  <display-name>Library simple web site</display-name>
 
     <servlet>
-        <servlet-name>SampleServlet</servlet-name>
-        <servlet-class>info.stepanoff.trsis.samples.jsp.SampleServlet</servlet-class>
+        <servlet-name>LibraryServlet</servlet-name>
+        <servlet-class>asd.library.LibraryServlet</servlet-class>
     </servlet>
     <servlet-mapping>
-        <servlet-name>SampleServlet</servlet-name>
-        <url-pattern>/sample</url-pattern>
+        <servlet-name>LibraryServlet</servlet-name>
+        <url-pattern>/lib</url-pattern>
     </servlet-mapping>
 
 </web-app>
